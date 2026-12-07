@@ -1,4 +1,19 @@
 # WebSword
+
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 02 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 03 · [Confirmed findings](#confirmed-findings) | Section |
+| 04 · [Next actions](#next-actions) | Section |
+| 05 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
 Detects whether text was written by AI or a human, using simple writing-pattern signals.
 Live: https://gitcoder12.github.io/Websword/
 
@@ -41,8 +56,3 @@ This section supplements the maintainer-authored README above. The original text
 - Testing how paraphrasing changes writing-pattern signals
 - Measuring false positives on edited human writing
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
